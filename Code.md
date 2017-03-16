@@ -1,4 +1,4 @@
-``/*
+`/*
  Copyright (C) 2011 J. Coliz <maniacbug@ymail.com>
 
  This program is free software; you can redistribute it and/or
@@ -297,4 +297,4 @@ void loop(void)
     }
   }
 }
-// vim:ai:cin:sts=2 sw=2 ft=cpp
+// vim:ai:cin:sts=2 sw=2 ft=cpp`
