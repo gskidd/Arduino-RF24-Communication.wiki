@@ -270,7 +270,7 @@ Continuously listens for a signal through the shared pipe for the other Arduino 
     }
   }
 ```
-Allows the user to change the role of the Arduino via the console
+Allows the user to change the role of the Arduino via the console. The user types in L if they want the Arduino to be in the receive role or they type R if they want the Arduino to be in transmit role.
 ```
   if ( Serial.available() )
   {
@@ -316,6 +316,3 @@ Allows the user to change the role of the Arduino via the console
 }
 // vim:ai:cin:sts=2 sw=2 ft=cpp
 ```
-***
-
-***
