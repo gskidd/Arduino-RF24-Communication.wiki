@@ -173,7 +173,7 @@ Instantiates the buttons if the role is transmit.
     }
   }
 ```
-Instantiates LED's if the role is receive (My schematic didn't have LED's, but they can be added.
+Instantiates LED's if the role is receive (My schematic didn't have LED's, but they can be added).
 ```
   // Turn LED's ON until we start getting keys
   if ( role == role_led )
@@ -194,13 +194,13 @@ Instantiates LED's if the role is receive (My schematic didn't have LED's, but t
 ```
 void loop(void)
 {
-  //
+```
+reads the button pins and transmit the data if the Arduino is in transmit role
+```
+//
   // Remote role.  If the state of any button has changed, send the whole state of
   // all buttons.
   //
-```
-This tells
-```
   if ( role == role_remote )
   {
     //radio.stopListening();
@@ -232,7 +232,9 @@ This tells
     // Try again in a short while
     delay(20);
   }
-
+```
+Continuously listens for a signal through the shared pipe for the other Arduino if it's in receive role 
+```
   //
   // LED role.  Receive the state of all buttons, and reflect that in the LEDs
   //
@@ -267,7 +269,9 @@ This tells
       }
     }
   }
-
+```
+Allows the user to change the role of the Arduino via the console
+```
   if ( Serial.available() )
   {
     char c = toupper(Serial.read());
