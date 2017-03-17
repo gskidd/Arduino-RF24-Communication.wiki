@@ -13,3 +13,6 @@ The explanation of the code is in the code page.
 ### Schematic
 Schematic is the same for both. The diagram to the right of the RF24 is corresponds to the 8 pins in the bottom right of the chip.
 ![](https://github.com/gskidd/Arduino-RF24-Communication/blob/master/RFArduinoScem.png)
+
+Below is a picture of what the layout looks like once wired up. Do the same for the second Arduino.
+![](https://github.com/gskidd/Arduino-RF24-Communication/blob/master/20170316_170003.jpg)
