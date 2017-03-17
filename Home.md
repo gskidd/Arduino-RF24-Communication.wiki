@@ -6,7 +6,9 @@ This project combines the Arduino Uno with a RF24 transceiver to wireless commun
 
 To get the Arduinos to communicate correctly, open up two instances of the Arduino IDE so two consoles can be opened up for both Arduinos. Don't open up one and click new to open up a second page. That does not work. Go to the Arduino shortcut and open up two Arduino IDE's.
 
-Make sure to connect the RF24 to the 3.3V, not the 5V. The 5V will fry the chip if you use it.
+Make sure to connect the RF24 to 3.3V, not the 5V. The 5V will fry the chip if you use it.
+
+The explanation of the code is in the code page.
 
 ### Schematic
 Schematic is the same for both. The diagram to the right of the RF24 is corresponds to the 8 pins in the bottom right of the chip.
